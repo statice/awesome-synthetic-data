@@ -15,6 +15,7 @@ Inspired by [Awesome Synthetic Data](https://github.com/gretelai/awesome-synthet
 # Open source tools
 
 + [Copulas](https://github.com/sdv-dev/Copulas): a Python library for modeling multivariate distributions and sampling from them using copula functions.
++ [Code Sentinel Data](https://huggingface.co/codesentineldata): synthetic clinical datasets in OMOP CDM built from published disease models rather than generative models trained on patient records. 59 free samples on Hugging Face with paired observed/ground-truth tables.
 + [CTGAN](https://github.com/sdv-dev/CTGAN): SDV’s collection of deep learning-based synthetic data generators for single table data.
 + [DataGene](https://github.com/firmai/datagene): a tool to train, test, and validate datasets, detect and compare dataset similarity between real and synthetic datasets.
 + [DoppelGANger](https://github.com/fjxmlzn/DoppelGANger): a synthetic data generation framework based on generative adversarial networks (GANs).
