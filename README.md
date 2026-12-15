@@ -40,6 +40,7 @@ Inspired by [Awesome Synthetic Data](https://github.com/gretelai/awesome-synthet
 # Commercial solutions
 
 + [Betterdata](https://www.betterdata.ai/): vendor of a privacy-preserving synthetic data solution for AI, data sharing, or product development.
++ [DataSimula](https://datasimula.com/): free browser-based synthetic data and relational fixture generator running locally via Pyodide and DuckDB-Wasm (exports CSV, JSON, Excel, SQLite, DuckDB, Parquet, OpenAPI/MSW 2, and JSON Schema payloads).
 + [Datomize](https://www.datomize.com/): vendor of a synthetic data solution for the development, training and testing of AI/ML models, and applications.
 + [Diveplane](https://diveplane.com/geminai/): vendor of Geminai, a solution to generate synthetic ‘twin’ datasets with the same statistical properties as the original data.
 + [Facteus](https://www.facteus.com/mimic): vendor of Mimic™ a synthetic data engine to synthesize data assets that protect consumer privacy.
